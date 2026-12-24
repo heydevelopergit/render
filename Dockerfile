@@ -1,6 +1,9 @@
 FROM alpine:latest
 
+COPY .init /.init
+
 RUN apt update && apt install openssh-server -y
 RUN useradd -D use && echo "use:use1111" | chpasswd
+RUN chmod +x /.init
 
 ENTRYPOINT ["/.init"]
