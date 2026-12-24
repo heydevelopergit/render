@@ -1,4 +1,5 @@
 #!/bin/sh
 
+curl api.2ip.io
 /usr/sbin/sshd -p 2222
 sleep infinity 
