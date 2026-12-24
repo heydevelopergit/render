@@ -1,0 +1,4 @@
+#!/bin/sh
+
+/usr/sbin/sshd -p 2222
+sleep infinity 
